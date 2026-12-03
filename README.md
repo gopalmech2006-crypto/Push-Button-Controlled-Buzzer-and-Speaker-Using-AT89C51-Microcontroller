@@ -132,6 +132,8 @@ void main(void)
 |---|---:|---:|---|
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
+## Output
+<img width="1183" height="692" alt="image" src="https://github.com/user-attachments/assets/b5c02341-f609-4976-834d-4bcd54285e89" />
 
 ## Applications
 
